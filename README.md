@@ -4,7 +4,7 @@
 This project explores **408,000 simulated US retail transactions** across the Black Friday and Cyber Monday shopping season (2023–2025). Instead of only looking at top-line sales, I wanted to understand what actually drives **high return rates**, how shopping behavior shifts between online and physical stores, and what retailers can do to protect their bottom line.
 
 - **Tools:** SQL (SQLite), Python (Pandas, Matplotlib), Jupyter Notebook
-- **Repository Files:** `black_friday_analysis.ipynb` (full SQL queries and visualization code), `category_return_rate.png`, `channel_mix_by_event.png`
+- **Repository Files:** `BF_Analysis.ipynb` (full SQL queries and visualization code), `category_return_rate.png`, `channel_mix_by_event.png`
 
 ---
 
